@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>JavaScript</title>
+<body>
+
+  <h1 id="resultado"></h1>
+
+  <script>
+    let opcao = 2;
+    let mensagem;
+
+    switch (opcao) {
+      case 1:
+        mensagem = "Abrir menu";
+        break;
+
+      case 2:
+        mensagem = "Abrir configurações";
+        break;
+
+      case 3:
+        mensagem = "Sair";
+        break;
+    }
+
+    document.getElementById("resultado").innerText = mensagem;
+  </script>
+
+</body>
+</head>
+</html>
